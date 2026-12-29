@@ -1,0 +1,65 @@
+{
+  "Vaccination": [
+    "2001 - BCG at birth",
+    "2001 - Hepatitis B (1st dose)",
+    "2001 - Polio Oral (OPV 1)",
+    "2003 - DPT booster",
+    "2006 - Typhoid Vaccine",
+    "2011 - Tdap booster",
+    "2016 - Hepatitis A",
+    "2020 - COVID-19 (1st & 2nd dose)",
+    "2022 - COVID-19 Booster"
+  ],
+  "Allergies": [
+    "2002 - Diagnosed with dust allergy",
+    "2007 - Skin rash after detergent exposure",
+    "2011 - Allergy symptoms reduced",
+    "2018 - Developed pollen allergy",
+    "2023 - Mild food allergy (nuts)"
+  ],
+  "Surgery": [
+    "2004 - Tonsillectomy",
+    "2012 - Appendectomy",
+    "2016 - Dental surgery",
+    "2021 - Minor hand fracture surgery"
+  ],
+  "Medicines": [
+    "2002 - Antibiotics for ear infection",
+    "2011 - Antihistamines for allergies",
+    "2016 - Painkillers post dental surgery",
+    "2022 - Antihypertensive medication started",
+    "2024 - Iron supplements prescribed"
+  ],
+  "Vitamin Deficiency": [
+    "2003 - Mild Vitamin D deficiency",
+    "2006 - Multivitamin supplements taken",
+    "2010 - Iron deficiency diagnosed",
+    "2015 - B12 deficiency noted",
+    "2023 - Vitamin D3 supplements restarted"
+  ],
+  "Blood Pressure": [
+    "2001 - Normal BP at birth",
+    "2015 - Slightly elevated BP during exam",
+    "2018 - BP within normal range",
+    "2020 - Stage 1 Hypertension detected",
+    "2022 - BP controlled with medication"
+  ],
+  "Chronic Disease": [
+    "2014 - Pre-diabetic condition noticed",
+    "2017 - Diagnosed with Type 2 Diabetes",
+    "2019 - Mild Hypertension recorded",
+    "2023 - Diabetes well-managed with diet & exercise"
+  ],
+  "Vision": [
+    "2002 - Normal vision recorded",
+    "2009 - Slight myopia detected",
+    "2015 - Prescription glasses recommended (-1.25 D)",
+    "2021 - Stable vision with corrected lenses"
+  ],
+  "Hearing": [
+    "2001 - Passed newborn hearing test",
+    "2006 - Mild ear infection treated",
+    "2013 - Slight hearing loss in right ear",
+    "2022 - Hearing aids not required, condition stable"
+  ]
+}
